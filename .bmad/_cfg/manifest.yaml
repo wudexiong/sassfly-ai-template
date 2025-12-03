@@ -1,0 +1,10 @@
+installation:
+  version: 6.0.0-alpha.13
+  installDate: '2025-12-03T15:03:31.652Z'
+  lastUpdated: '2025-12-03T15:03:31.652Z'
+modules:
+  - core
+  - bmm
+ides:
+  - claude-code
+  - iflow
